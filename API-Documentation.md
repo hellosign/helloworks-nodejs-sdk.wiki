@@ -14,9 +14,9 @@
 
 ---
 
-# Class: HelloSign
+# Class: HelloWorks
 
-**`new HelloSign(config)`**
+**`new HelloWorks(config)`**
 
 Create a new HelloWorks SDK client instance in order to make HelloWorks API requests from your Node.js app. In most cases, only one instance should exist per application.
 
