@@ -138,17 +138,11 @@ Creates a new workflow instance from the workflow with the given ID and the give
 {
   id: String,
   mode: String,
-  steps: [
-    {
-      step: String,
-      role: String,
-      participant: String,
-      url: String
-    },
-    // ...
-  ]
+  steps: Step[]
 }
 ```
+
+See [Type: Step](#type-step).
 
 ###### Examples
 
@@ -295,16 +289,10 @@ Gets the instances steps for a given workflow instance. More information about t
 ###### Resolves
 
 ```js
-[
-  {
-    step: String,
-    role: String,
-    participant: String,
-    url: String
-  },
-  // ...
-]
+Step[]
 ```
+
+See [Type: Step](#type-step).
 
 ###### Example
 
