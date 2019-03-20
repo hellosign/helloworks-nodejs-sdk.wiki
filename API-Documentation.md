@@ -126,12 +126,6 @@ Creates a new workflow instance from the workflow with the given ID and the give
 
     > URL to redirect the user to upon completion of a signer step.
 
-  * `delegatedAuth` *boolean* (optional)
-
-    > Flag to indicate if the completed documents should be sent as attachments in the email sent at completion of the workflow.
-    >
-    > Defaults to `false`.
-
   * `documentDelivery` *boolean* (optional)
 
     > Flag that this will mute notifications and allow teams to fetch an authenticated url.
@@ -192,7 +186,6 @@ Creates a new workflow instance from the workflow with the given ID and the give
     },
     callbackUrl: 'https://example.com/callback',
     redirectUrl: 'https://example.com/success',
-    delegatedAuth: true,
     documentDelivery: true
   }).then((instance) => {
     // ...
