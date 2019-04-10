@@ -29,11 +29,15 @@
 
   A HelloWorks API key secret to use when running tests.
   
-* **`HW_TEST_WORKFLOW_ID`**
+* **`HW_TEST_EMAIL_ADDRESS`**
 
-  A HelloWorks workflow ID to use when running tests.
+  An email address to use for testing. Ideally this should be a real email address (one that won't bounce).
   
 * **`HW_TEST_COMPLETED_INSTANCE_ID`**
 
   A completed HelloWorks workflow instance ID to use when running tests.
+  
+* **`HW_TEST_WORKFLOW_ID`**
+
+  A HelloWorks workflow ID to use when running tests.
   
